@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\uC815\uD604\uC11C\\Desktop\\\uACF5\uBD80\\25\uB144 2\uD559\uAE30\\\uC2DC\uC18C\uD504\\\uC2E4\uC2B5\\\uC2E4\uC2B5 10\uC8FC\uCC28\\Macro-Processor\\Macro-Processor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C51DB4-3DEA-4002-88F1-9DBBD86CD49B}|Macro-Processor\\Macro-Processor.vcxproj|C:\\Users\\\uC815\uD604\uC11C\\Desktop\\\uACF5\uBD80\\25\uB144 2\uD559\uAE30\\\uC2DC\uC18C\uD504\\\uC2E4\uC2B5\\\uC2E4\uC2B5 10\uC8FC\uCC28\\Macro-Processor\\Macro-Processor\\Macro-Processor\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B0C51DB4-3DEA-4002-88F1-9DBBD86CD49B}|Macro-Processor\\Macro-Processor.vcxproj|solutionrelative:Macro-Processor\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\\uC815\uD604\uC11C\\Desktop\\\uACF5\uBD80\\25\uB144 2\uD559\uAE30\\\uC2DC\uC18C\uD504\\\uC2E4\uC2B5\\\uC2E4\uC2B5 10\uC8FC\uCC28\\Macro-Processor\\Macro-Processor\\Macro-Processor\\main.cpp",
+              "RelativeDocumentMoniker": "Macro-Processor\\main.cpp",
+              "ToolTip": "C:\\Users\\\uC815\uD604\uC11C\\Desktop\\\uACF5\uBD80\\25\uB144 2\uD559\uAE30\\\uC2DC\uC18C\uD504\\\uC2E4\uC2B5\\\uC2E4\uC2B5 10\uC8FC\uCC28\\Macro-Processor\\Macro-Processor\\Macro-Processor\\main.cpp",
+              "RelativeToolTip": "Macro-Processor\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T04:23:33.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
